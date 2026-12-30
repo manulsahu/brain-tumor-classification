@@ -16,9 +16,6 @@ __pycache__/
 *.keras
 metrics_summary.json
 
-# Dataset (downloaded/placed locally)
-dataset/
-
 # OS & editor files
 .DS_Store
 Thumbs.db
