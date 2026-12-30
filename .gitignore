@@ -16,6 +16,10 @@ __pycache__/
 *.keras
 metrics_summary.json
 
+# Uploaded MRI scans
+uploads/
+BrainTumor Classification DL/uploads/
+
 # OS & editor files
 .DS_Store
 Thumbs.db
